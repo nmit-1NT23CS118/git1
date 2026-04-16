@@ -18,7 +18,7 @@ def divide(x, y):
 
 def main():
     """Main function to run the calculator"""
-    print("Select operation:  the sign of the operation is used to select the operation")
+    print("Select operation:used to select the operation")
     print("1. Add")
     print("2. Subtract")
     print("3. Multiply")
